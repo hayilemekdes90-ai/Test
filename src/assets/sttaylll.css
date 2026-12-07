@@ -1,0 +1,9 @@
+body{background-color: black;
+color: white;}
+#qu{
+border: rgb(218, 210, 210) solid 3px;
+height: 60px;
+width: 200px;
+padding: 20px;
+
+}

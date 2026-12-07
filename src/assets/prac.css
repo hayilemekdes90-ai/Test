@@ -1,0 +1,29 @@
+.continor{
+    margin-top: 70px;
+}
+.but{
+    text-align: center;
+    margin-bottom: 30px;
+    
+}
+.chang{
+
+    text-align: center;
+    gap:20px;
+    padding: 6px;
+
+}
+.chang button{padding:10px;
+    background-color:rgb(78, 78, 175);
+    gap:200px;
+    font-size: 60px;
+    cursor: pointer;
+
+    }
+    .but button{
+        font-size: 100px;
+    }
+    .mid{
+        margin-left: 50px;
+        margin-right:60px
+    }

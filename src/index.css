@@ -1,0 +1,9 @@
+.continer{
+    box-shadow: 10px 10px 10px 10px black;
+   border-radius: 15px; 
+ max-width: 40%;
+ padding: 20px;
+ display: inline-block;
+ height: auto;
+   border: 2px solid rgb(231, 227, 227);
+}

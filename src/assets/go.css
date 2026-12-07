@@ -1,0 +1,17 @@
+h1{text-align: center;
+    border: 7px brown groove;
+    background-color: rgb(184, 165, 165);
+}
+#box{text-align: center;
+    border: 2px black solid;
+    height:100px;
+    width:100px;
+    border-radius:10px;
+    padding: 20px;
+    right:300px;
+    
+    
+}
+.chang{display: flex;
+    margin-left:37%;
+}
